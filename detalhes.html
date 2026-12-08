@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do jogo - Catálogo de Jogos</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/formularios.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html#inicio"><img src="img/console-com-letras-de-jogos-sinal-de-neon-no-fundo-do-tijolo_1262-11854.avif" alt=""> Catálogo de Jogos</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html#inicio">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#categorias">Categorias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#favoritos">Favoritos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html#cadastro">Cadastrar jogo</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4 py-md-5">
+        <section id="detalhes" class="content-section mb-5">
+            <h2 class="section-title">Detalhes do jogo</h2>
+            <article class="details-card" id="cardDetalhes">
+                <div class="details-heading">
+                    <div>
+                        <span class="game-category">JOGO EM DESTAQUE</span>
+                        <h3 class="mb-0" id="detalheNome">Nome do jogo</h3>
+                    </div>
+                </div>
+                <div class="row g-3 mt-2">
+                    <div class="col-12 col-md-6">
+                        <p><strong>Descrição:</strong> <span id="detalheDescricao">texto sobre o jogo.</span></p>
+                        <p><strong>Plataforma:</strong> <span id="detalhePlataforma">PC, Console, Celular</span></p>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <p><strong>Categoria:</strong> <span id="detalheCategoria">Ação</span></p>
+                        <p><strong>Nota:</strong> <span class="rating" id="detalheNota"> 9,0</span></p>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-primary mt-2" id="btnFavoritar">Adicionar aos favoritos</button>
+                <!-- mensagem do botao de favoritos -->
+                <p id="msgFavorito" class="small mt-2 mb-0 d-none"></p>
+                <p class="mb-0 mt-3"><a href="index.html#inicio" class="text-link">Voltar para o início ↑</a></p>
+            </article>
+
+            <!-- aparece se a pagina for aberta sem clicar em "Detalhes do jogo" em algum card -->
+            <article class="details-card d-none" id="semJogo">
+                <p class="mb-2">Nenhum jogo escolhido.</p>
+                <p class="mb-0">Volte ao <a href="index.html#inicio" class="text-link">catálogo</a> e clique em "Detalhes do jogo" em algum jogo.</p>
+            </article>
+        </section>
+
+        <section id="sobre" class="about-section text-center">
+            <h2 class="section-title">Sobre o projeto</h2>
+            <p>Catálogo de Jogos desenvolvido por Davi Augusto e Arthur Dias.</p>
+            <p class="mb-0">© 2026 Catálogo de Jogos</p>
+        </section>
+    </main>
+
+    <footer class="text-center py-4">
+        <a href="index.html#inicio">Voltar ao início ↑</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/detalhes.js"></script>
+</body>
+
+</html>
