@@ -28,6 +28,7 @@ function validarBusca(valor) {
     return "";
 }
 
+// quando envia a busca valida e filtra os jogos
 formBusca.addEventListener("submit", function (evento) {
     evento.preventDefault(); // pra pagina nao recarregar
 
@@ -83,6 +84,7 @@ campoBusca.addEventListener("input", function () {
 
 // botoes de categoria filtram os jogos em destaque
 document.querySelectorAll(".category-card").forEach(function (botao) {
+    // quando clica na categoria mostra so os jogos dela
     botao.addEventListener("click", function () {
         const categoria = botao.textContent.trim();
 

@@ -69,6 +69,7 @@ if (jogoSelecionado === null || jogoSelecionado === "") {
     atualizarBotaoFavoritar();
 }
 
+// quando clica no botao adiciona ou remove dos favoritos
 btnFavoritar.addEventListener("click", function () {
     const favoritos = lerFavoritos();
 

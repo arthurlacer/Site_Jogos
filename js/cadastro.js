@@ -81,6 +81,7 @@ function criarCard(jogo) {
     return col;
 }
 
+// quando envia o cadastro valida os campos e cria o card
 formCadastro.addEventListener("submit", function (evento) {
     evento.preventDefault(); // pra pagina nao recarregar
     limparErros();

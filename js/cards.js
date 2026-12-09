@@ -27,6 +27,8 @@ function excluirJogo(jogo) {
     if (!confirm("Tem certeza que deseja excluir " + nome + " do catálogo?")) return;
 
     jogo.remove();
+    const item = acharItemFavorito(nome);
+    if (item !== null) removerFavorito(item);
 }
 
 // o clique fica na lista de jogos pra funcionar nos cards novos tambem

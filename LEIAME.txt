@@ -1,57 +1,41 @@
-Entrega 6:
+Entrega final - Catálogo de Jogos
 
 Grupo:
 - Arthur Dias
 - Davi Augusto
 
-Descrição das funcionalidades:
-Site de catálogo de jogos onde da pra pesquisar um jogo, filtrar por
-categoria, ver os detalhes, montar a lista de favoritos e cadastrar
-jogos novos.
+Sinopse:
+O nosso trabalho é um site de catálogo de jogos. A ideia é a pessoa
+conseguir achar um jogo, ver as informações dele e montar a lista de
+jogos favoritos dela. Também da pra cadastrar jogos novos e excluir
+jogos do catálogo. Usamos HTML, CSS, Bootstrap e JavaScript, e separamos
+o css e o js em arquivos diferentes pra ficar mais fácil de entender e
+de mexer.
 
-O que foi aplicado na atividade 6:
+O que tem no site:
+- Busca: digita o nome do jogo e clica em Buscar. Se digitar errado
+  (vazio, muito curto ou com símbolo) aparece a mensagem de erro.
+- Categorias: clicando em uma categoria aparecem só os jogos dela.
+- Detalhes do jogo: o botão do card abre uma página só com os detalhes
+  do jogo (descrição, plataforma, categoria e nota) em outra aba.
+- Favoritos: na página de detalhes tem um botão que adiciona ou remove
+  o jogo dos favoritos. A lista mostra o total de jogos, da pra remover
+  por ela e clicando no nome o jogo abre de novo nos detalhes.
+- Cadastro: formulário com validação pra adicionar um jogo novo, com
+  foto opcional (sem foto o card mostra a primeira letra do nome).
+- Excluir jogo: tira o card do catálogo, mas antes pergunta se tem
+  certeza.
 
-Reorganizamos o código separando o css e o JavaScript de maneira
-que o código ficasse mais fácil de mudar e de ser entendido.
+Fluxo principal (montar a lista de favoritos):
+1- Achar o jogo pela busca, pela categoria ou direto no card.
+2- Clicar em "Detalhes do jogo" pra abrir a página de detalhes.
+3- Clicar em "Adicionar aos favoritos". O botão vira "Remover dos
+   favoritos", então o mesmo botão serve pra colocar e tirar.
+4- Voltar na aba do catálogo e ver o jogo na lista de Favoritos com o
+   total atualizado.
+5- A lista fica salva no navegador (localStorage), então mesmo
+   recarregando a página os favoritos continuam lá.
 
-O fluxo principal do site é montar a lista de favoritos. Nas outras
-entregas cada parte funcionava sozinha, agora ligamos tudo pra pessoa
-conseguir ir do começo ao fim sem travar. Não mexemos no HTML, foi tudo
-feito no javascript  usando os elementos que já existiam.
-
-1- Escolher o jogo: pela busca, pelo filtro de categoria ou direto no
-   card, o botão Detalhes do jogo abre o jogo na parte de detalhes.
-2- O botão dos detalhes agora muda sozinho: se o jogo ainda não está
-   nos favoritos aparece "Adicionar aos favoritos", se já está aparece
-   "Remover dos favoritos". Assim da pra colocar e tirar o jogo pelo
-   mesmo botão.
-3- Conferir o total: o texto embaixo do título "Favoritos" mostra
-   quantos jogos tem na lista e atualiza toda vez que adiciona ou remove.
-   Se a lista ficar vazia aparece uma mensagem explicando como escolher.
-4- Clicando no nome de um jogo na lista de favoritos ele abre de novo
-   nos detalhes (os Jogo 1 e Jogo 2 são só exemplo, então mostra
-   um aviso que eles não estão no catálogo).
-5- Concluir/confirmar: a lista de favoritos fica salva no navegador
-   localStorage, então se recarregar a página os favoritos continuam
-   lá do jeito que a pessoa deixou.
-6- Quando cadastra um jogo novo, o filtro/busca é limpo pra ele
-   aparecer junto com os outros e ele já abre nos detalhes.
-7- A foto do cadastro agora funciona: a imagem escolhida aparece no
-   card do jogo novo e se ajusta ao tamanho da tela igual as fotos dos outros cards. A foto não é obrigatória, sem
-   ela o card continua mostrando a primeira letra do nome. Se escolher
-   um arquivo que não é imagem aparece erro.
-
-Passos para reproduzir o fluxo:
-1- Clicar em Remover nos favoritos de exemplo e ver o total
-   diminuir até aparecer a mensagem de lista vazia.
-2- Em Pesquisar jogos digitar o nome de um jogo e clicar em Buscar para achar o jogo.
-3- Clicar em Detalhes do jogo.
-4- Clicar em Adicionar aos favoritos: aparece a mensagem verde, o
-   botão vira Remover dos favoritos e o total muda de novo.
-5- Clicar em Remover dos favoritos.
-6- Recarregar a página: a lista continua igual antes.
-
-Observação: os jogos cadastrados ainda não ficam salvos quando recarrega
-a página, só a lista de favoritos. Se um jogo cadastrado estiver nos
-favoritos ele continua na lista, mas não da pra abrir os detalhes dele
-depois de recarregar.
+Observação: os jogos cadastrados e excluídos não ficam salvos, quando
+recarrega a página o catálogo volta ao normal. Só a lista de favoritos
+fica salva. Os itens "Jogo 1" e "Jogo 2" dos favoritos são só exemplo.

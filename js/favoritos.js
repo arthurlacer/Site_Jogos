@@ -85,8 +85,8 @@ function carregarFavoritos() {
         salvos = null;
     }
 
+    listaFavoritos.innerHTML = ""; // sempre limpa os exemplos do html
     if (Array.isArray(salvos)) {
-        listaFavoritos.innerHTML = "";
         salvos.forEach(function (nome) {
             criarItemFavorito(nome);
         });
